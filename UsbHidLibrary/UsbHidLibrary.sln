@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32616.157
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UsbHidLibrary", "UsbHidLibrary\UsbHidLibrary.csproj", "{0ED153E3-0AD0-4984-8BA3-46F0FE847728}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0ED153E3-0AD0-4984-8BA3-46F0FE847728}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0ED153E3-0AD0-4984-8BA3-46F0FE847728}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0ED153E3-0AD0-4984-8BA3-46F0FE847728}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0ED153E3-0AD0-4984-8BA3-46F0FE847728}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {54446783-ED21-4EA9-8319-E841F480EF73}
+	EndGlobalSection
+EndGlobal

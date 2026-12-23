@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED153E3-0AD0-4984-8BA3-46F0FE847728}|UsbHidLibrary\\UsbHidLibrary.csproj|C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\winusb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED153E3-0AD0-4984-8BA3-46F0FE847728}|UsbHidLibrary\\UsbHidLibrary.csproj|solutionrelative:UsbHidLibrary\\winusb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED153E3-0AD0-4984-8BA3-46F0FE847728}|UsbHidLibrary\\UsbHidLibrary.csproj|C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\specifieddevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED153E3-0AD0-4984-8BA3-46F0FE847728}|UsbHidLibrary\\UsbHidLibrary.csproj|solutionrelative:UsbHidLibrary\\specifieddevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED153E3-0AD0-4984-8BA3-46F0FE847728}|UsbHidLibrary\\UsbHidLibrary.csproj|C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\hiddevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED153E3-0AD0-4984-8BA3-46F0FE847728}|UsbHidLibrary\\UsbHidLibrary.csproj|solutionrelative:UsbHidLibrary\\hiddevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED153E3-0AD0-4984-8BA3-46F0FE847728}|UsbHidLibrary\\UsbHidLibrary.csproj|c:\\users\\brsiluca\\documents\\github\\nimh_usb_charger\\4.software\\UsbHidLibrary\\UsbHidLibrary\\specifiedoutputreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED153E3-0AD0-4984-8BA3-46F0FE847728}|UsbHidLibrary\\UsbHidLibrary.csproj|solutionrelative:UsbHidLibrary\\specifiedoutputreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED153E3-0AD0-4984-8BA3-46F0FE847728}|UsbHidLibrary\\UsbHidLibrary.csproj|C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\specifiedinputreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED153E3-0AD0-4984-8BA3-46F0FE847728}|UsbHidLibrary\\UsbHidLibrary.csproj|solutionrelative:UsbHidLibrary\\specifiedinputreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED153E3-0AD0-4984-8BA3-46F0FE847728}|UsbHidLibrary\\UsbHidLibrary.csproj|C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\UsbHidPort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED153E3-0AD0-4984-8BA3-46F0FE847728}|UsbHidLibrary\\UsbHidLibrary.csproj|solutionrelative:UsbHidLibrary\\UsbHidPort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED153E3-0AD0-4984-8BA3-46F0FE847728}|UsbHidLibrary\\UsbHidLibrary.csproj|C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\UsbHidPort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0ED153E3-0AD0-4984-8BA3-46F0FE847728}|UsbHidLibrary\\UsbHidLibrary.csproj|solutionrelative:UsbHidLibrary\\UsbHidPort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SpecifiedInputReport.cs",
+              "DocumentMoniker": "C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\SpecifiedInputReport.cs",
+              "RelativeDocumentMoniker": "UsbHidLibrary\\SpecifiedInputReport.cs",
+              "ToolTip": "C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\SpecifiedInputReport.cs",
+              "RelativeToolTip": "UsbHidLibrary\\SpecifiedInputReport.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:17:37.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SpecifiedOutputReport.cs",
+              "DocumentMoniker": "C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\SpecifiedOutputReport.cs",
+              "RelativeDocumentMoniker": "UsbHidLibrary\\SpecifiedOutputReport.cs",
+              "ToolTip": "C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\SpecifiedOutputReport.cs",
+              "RelativeToolTip": "UsbHidLibrary\\SpecifiedOutputReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:17:37.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SpecifiedDevice.cs",
+              "DocumentMoniker": "C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\SpecifiedDevice.cs",
+              "RelativeDocumentMoniker": "UsbHidLibrary\\SpecifiedDevice.cs",
+              "ToolTip": "C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\SpecifiedDevice.cs",
+              "RelativeToolTip": "UsbHidLibrary\\SpecifiedDevice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:17:37.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HidDevice.cs",
+              "DocumentMoniker": "C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\HidDevice.cs",
+              "RelativeDocumentMoniker": "UsbHidLibrary\\HidDevice.cs",
+              "ToolTip": "C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\HidDevice.cs",
+              "RelativeToolTip": "UsbHidLibrary\\HidDevice.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAQwGMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:17:37.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WinUSB.cs",
+              "DocumentMoniker": "C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\WinUSB.cs",
+              "RelativeDocumentMoniker": "UsbHidLibrary\\WinUSB.cs",
+              "ToolTip": "C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\WinUSB.cs",
+              "RelativeToolTip": "UsbHidLibrary\\WinUSB.cs",
+              "ViewState": "AgIAAPkBAAAAAAAAAAAuwA8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:17:37.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsbHidPort.cs",
+              "DocumentMoniker": "C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\UsbHidPort.cs",
+              "RelativeDocumentMoniker": "UsbHidLibrary\\UsbHidPort.cs",
+              "ToolTip": "C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\UsbHidPort.cs",
+              "RelativeToolTip": "UsbHidLibrary\\UsbHidPort.cs",
+              "ViewState": "AQIAANwAAAAAAAAAAADwvzMAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000587|",
+              "WhenOpened": "2025-12-16T17:17:37.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UsbHidPort.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\brsiluca\\Documents\\GitHub\\NiMH_USB_Charger\\4.Software\\UsbHidLibrary\\UsbHidLibrary\\UsbHidPort.cs",
+              "RelativeDocumentMoniker": "UsbHidLibrary\\UsbHidPort.cs",
+              "ToolTip": "C:\\Users\\brsiluc\\Documents\\repo\\TestHID\\UsbHidLibrary\\UsbHidLibrary\\UsbHidPort.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\brsiluc\\Documents\\repo\\TestHID\\UsbHidLibrary\\UsbHidLibrary\\UsbHidPort.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000587|",
+              "WhenOpened": "2025-12-16T17:17:37.347Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

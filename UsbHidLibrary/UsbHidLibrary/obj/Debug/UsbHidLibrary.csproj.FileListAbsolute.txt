@@ -1,0 +1,12 @@
+C:\Users\brsiluca\Documents\GitHub\NiMH_USB_Charger\4.Software\UsbHidLibrary\UsbHidLibrary\bin\Debug\UsbHidLibrary.dll
+C:\Users\brsiluca\Documents\GitHub\NiMH_USB_Charger\4.Software\UsbHidLibrary\UsbHidLibrary\bin\Debug\UsbHidLibrary.pdb
+C:\Users\brsiluca\Documents\GitHub\NiMH_USB_Charger\4.Software\UsbHidLibrary\UsbHidLibrary\obj\Debug\UsbHidLibrary.csproj.AssemblyReference.cache
+C:\Users\brsiluca\Documents\GitHub\NiMH_USB_Charger\4.Software\UsbHidLibrary\UsbHidLibrary\obj\Debug\UsbHidLibrary.csproj.CoreCompileInputs.cache
+C:\Users\brsiluca\Documents\GitHub\NiMH_USB_Charger\4.Software\UsbHidLibrary\UsbHidLibrary\obj\Debug\UsbHidLibrary.dll
+C:\Users\brsiluca\Documents\GitHub\NiMH_USB_Charger\4.Software\UsbHidLibrary\UsbHidLibrary\obj\Debug\UsbHidLibrary.pdb
+C:\Users\lucas\Documents\Github\NiMH_USB_Charger\4.Software\UsbHidLibrary\UsbHidLibrary\bin\Debug\UsbHidLibrary.dll
+C:\Users\lucas\Documents\Github\NiMH_USB_Charger\4.Software\UsbHidLibrary\UsbHidLibrary\bin\Debug\UsbHidLibrary.pdb
+C:\Users\lucas\Documents\Github\NiMH_USB_Charger\4.Software\UsbHidLibrary\UsbHidLibrary\obj\Debug\UsbHidLibrary.csproj.AssemblyReference.cache
+C:\Users\lucas\Documents\Github\NiMH_USB_Charger\4.Software\UsbHidLibrary\UsbHidLibrary\obj\Debug\UsbHidLibrary.csproj.CoreCompileInputs.cache
+C:\Users\lucas\Documents\Github\NiMH_USB_Charger\4.Software\UsbHidLibrary\UsbHidLibrary\obj\Debug\UsbHidLibrary.dll
+C:\Users\lucas\Documents\Github\NiMH_USB_Charger\4.Software\UsbHidLibrary\UsbHidLibrary\obj\Debug\UsbHidLibrary.pdb
