@@ -1,1 +1,1 @@
-# Canis-Tech-CSharp-Controls
+# CanisTech-CSharp-Controls
